@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teste da balança</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 16px; font-family: system-ui, sans-serif; font-size: 22px; background: #fff; color: #111; }
+      h1 { margin: 0 0 12px; font-size: 36px; }
+      button { min-height: 72px; padding: 12px 28px; font-size: 28px; font-weight: 600; border: 0; border-radius: 12px; background: #1b5e20; color: #fff; }
+      button.secundario { background: #455a64; margin-top: 12px; }
+      button:disabled { opacity: 0.5; }
+      #estado { margin: 16px 0 0; min-height: 1.4em; font-size: 26px; }
+      #estado.erro { color: #b71c1c; font-weight: 600; }
+      #peso { margin: 8px 0; font-size: 112px; font-weight: 700; line-height: 1.1; }
+      #registro { height: 40vh; overflow-y: auto; margin: 0; padding: 8px; border: 2px solid #999; border-radius: 8px; background: #f5f5f5; font: 16px/1.4 ui-monospace, monospace; white-space: pre-wrap; word-break: break-all; }
+      #relatorio { display: none; width: 100%; height: 40vh; margin-top: 12px; font: 16px/1.4 ui-monospace, monospace; }
+      #aviso { font-size: 28px; font-weight: 600; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Ch11aTMq.js"></script>
+  </head>
+  <body>
+    <h1>Teste da balança</h1>
+    <p id="aviso" hidden></p>
+    <div id="painel">
+      <button id="botao" type="button">Procurar balança</button>
+      <p id="estado"></p>
+      <div id="peso">—</div>
+      <pre id="registro"></pre>
+      <button id="copiar" class="secundario" type="button">Copiar relatório</button>
+      <textarea id="relatorio" readonly></textarea>
+    </div>
+  </body>
+</html>
